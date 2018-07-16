@@ -6,6 +6,6 @@
 Choromeでしか動作しません。
 
 ### 診断結果
-[こちら](Result)
+[こちら](Results)
 
 
